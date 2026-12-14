@@ -2,3 +2,4 @@
 # （CI が入れるのは pyproject.toml の extras だけ）
 # Dependabot の警告を起こすために宣言している。
 certifi==2026.9.1
+zipp==3.18.0
