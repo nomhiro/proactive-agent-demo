@@ -1,0 +1,4 @@
+# デモ用の依存の宣言。どこからもインストールしない。
+# （CI が入れるのは pyproject.toml の extras だけ）
+# Dependabot の警告を起こすために宣言している。
+certifi==2026.9.1
