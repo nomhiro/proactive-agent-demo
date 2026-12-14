@@ -9,7 +9,7 @@ def apply_discount(price: int, percent: int) -> int:
         raise ValueError("price は 0 以上")
     if not 0 <= percent <= 100:
         raise ValueError("percent は 0 から 100")
-    return price * (100 - percent) // 100
+    return price - price * percent // 100
 
 
 def total(prices: list[int], percent: int = 0) -> int:
